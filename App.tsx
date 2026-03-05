@@ -89,7 +89,7 @@ export default function App() {
       {showCamera && (
         <Camera
           style={{ height: 300 }}
-          cameraType={CameraType.Back}
+          cameraType={CameraType.Front}
         />
       )}
     </View>
